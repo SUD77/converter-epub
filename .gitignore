@@ -1,0 +1,7 @@
+# Build output
+*.exe
+*.exe~
+
+# Go workspace
+*.sum
+vendor/

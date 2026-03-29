@@ -5,3 +5,6 @@
 # Go workspace
 *.sum
 vendor/
+
+# Claude Code local settings
+.claude/
